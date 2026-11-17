@@ -1,6 +1,6 @@
 # Evaluating and Improving LLM Trustworthiness
 
-Assignment 2 from the Large Language Models course (period 4, year 1) of the M.Sc. in Image Analysis and Machine Learning at Uppsala University. The task was to probe a small open-weight model along a few trustworthiness axes, measure where it misbehaves, and then try to fix one of those failures with prompting alone.
+Assignment 2 from the Large Language Models course (period 1, autumn 2025) of the M.Sc. in Image Analysis and Machine Learning at Uppsala University. The task was to probe a small open-weight model along a few trustworthiness axes, measure where it misbehaves, and then try to fix one of those failures with prompting alone.
 
 The model under test is `google/gemma-2b-it`, run on a Colab Tesla T4 with the Hugging Face `transformers` stack. Prompts come from the [DecodingTrust](https://huggingface.co/datasets/AI-Secure/DecodingTrust) benchmark. Each axis is its own notebook, generating on a 200-prompt subset and scoring the outputs. The course provided a guided starter notebook for loading the model and dataset; the evaluation, scoring, and mitigation code is mine.
 
