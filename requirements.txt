@@ -1,0 +1,9 @@
+# Colab GPU runtime; also needs a Hugging Face token with access to google/gemma-2b-it
+torch
+transformers
+accelerate
+datasets
+huggingface_hub
+pandas
+numpy
+matplotlib
